@@ -1,0 +1,28 @@
+{
+    "prefix": "garden",
+    "name": "Garden SVG Icons",
+    "total": 1491,
+    "author": {
+        "name": "Zendesk",
+        "url": "https://github.com/zendeskgarden/svg-icons"
+    },
+    "license": {
+        "title": "Apache 2.0",
+        "spdx": "Apache-2.0",
+        "url": "https://github.com/zendeskgarden/svg-icons/blob/main/LICENSE.md"
+    },
+    "samples": [
+        "asterisk-20",
+        "bookmark-fill-20",
+        "moon-fill-20",
+        "folder-fill-20",
+        "check-sm-20",
+        "play-fill-20"
+    ],
+    "category": "UI Other / Mixed Grid",
+    "tags": [
+        "Precise Shapes",
+        "Has Padding"
+    ],
+    "palette": false
+}
